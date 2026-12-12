@@ -1,0 +1,46 @@
+question,type,expected,method,predicted,top3,top1_correct,top3_correct
+what is LIFO,keyword,stacks,TF-IDF,stacks,"stacks, heaps, complexity",True,True
+what is LIFO,keyword,stacks,BM25,stacks,"stacks, heaps, complexity",True,True
+what is LIFO,keyword,stacks,Dense,stacks,"stacks, queues, heaps",True,True
+how to handle collision in hash table,keyword,hashing,TF-IDF,hashing,"hashing, linked-lists, complexity",True,True
+how to handle collision in hash table,keyword,hashing,BM25,hashing,"hashing, complexity, linked-lists",True,True
+how to handle collision in hash table,keyword,hashing,Dense,hashing,"hashing, stacks, dynamic-programming",True,True
+heapify priority queue,keyword,heaps,TF-IDF,heaps,"heaps, shortest-paths, queues",True,True
+heapify priority queue,keyword,heaps,BM25,heaps,"heaps, shortest-paths, queues",True,True
+heapify priority queue,keyword,heaps,Dense,queues,"queues, stacks, heaps",False,True
+Dijkstra negative edge weights,keyword,shortest-paths,TF-IDF,shortest-paths,"shortest-paths, stacks, queues",True,True
+Dijkstra negative edge weights,keyword,shortest-paths,BM25,shortest-paths,"shortest-paths, stacks, queues",True,True
+Dijkstra negative edge weights,keyword,shortest-paths,Dense,shortest-paths,"shortest-paths, stacks, dynamic-programming",True,True
+inorder traversal of binary search tree,keyword,bst,TF-IDF,bst,"bst, binary-search, graphs",True,True
+inorder traversal of binary search tree,keyword,bst,BM25,bst,"bst, binary-search, heaps",True,True
+inorder traversal of binary search tree,keyword,bst,Dense,bst,"bst, graphs, binary-search",True,True
+last in first out,paraphrase,stacks,TF-IDF,graphs,"graphs, stacks, arrays",False,True
+last in first out,paraphrase,stacks,BM25,stacks,"stacks, graphs, arrays",True,True
+last in first out,paraphrase,stacks,Dense,quick-sort,"quick-sort, shortest-paths, stacks",False,True
+why is my recursive fibonacci so slow,paraphrase,recursion,TF-IDF,recursion,"recursion, heaps, binary-search",True,True
+why is my recursive fibonacci so slow,paraphrase,recursion,BM25,recursion,"recursion, heaps, quick-sort",True,True
+why is my recursive fibonacci so slow,paraphrase,recursion,Dense,recursion,"recursion, quick-sort, queues",True,True
+which sorting method is slow when the input is already ordered,paraphrase,quick-sort,TF-IDF,quick-sort,"quick-sort, arrays, heaps",True,True
+which sorting method is slow when the input is already ordered,paraphrase,quick-sort,BM25,quick-sort,"quick-sort, arrays, hashing",True,True
+which sorting method is slow when the input is already ordered,paraphrase,quick-sort,Dense,quick-sort,"quick-sort, binary-search, merge-sort",True,True
+how to explore a network level by level,paraphrase,graphs,TF-IDF,graphs,"graphs, hashing, linked-lists",True,True
+how to explore a network level by level,paraphrase,graphs,BM25,graphs,"graphs, hashing, complexity",True,True
+how to explore a network level by level,paraphrase,graphs,Dense,graphs,"graphs, shortest-paths, bst",True,True
+fastest way to look up an item by its position,paraphrase,arrays,TF-IDF,hashing,"hashing, dynamic-programming, linked-lists",False,False
+fastest way to look up an item by its position,paraphrase,arrays,BM25,dynamic-programming,"dynamic-programming, hashing, heaps",False,False
+fastest way to look up an item by its position,paraphrase,arrays,Dense,bst,"bst, binary-search, shortest-paths",False,False
+why can binary search overflow,keyword,binary-search,TF-IDF,binary-search,"binary-search, bst, heaps",True,True
+why can binary search overflow,keyword,binary-search,BM25,binary-search,"binary-search, bst, stacks",True,True
+why can binary search overflow,keyword,binary-search,Dense,binary-search,"binary-search, bst, heaps",True,True
+స్టాక్ అంటే ఏమిటి,multilingual,stacks,TF-IDF,(no match),,False,False
+స్టాక్ అంటే ఏమిటి,multilingual,stacks,BM25,(no match),,False,False
+స్టాక్ అంటే ఏమిటి,multilingual,stacks,Dense,heaps,"heaps, complexity, stacks",False,True
+क्यू में तत्व किस क्रम में निकलते हैं,multilingual,queues,TF-IDF,(no match),,False,False
+क्यू में तत्व किस क्रम में निकलते हैं,multilingual,queues,BM25,(no match),,False,False
+क्यू में तत्व किस क्रम में निकलते हैं,multilingual,queues,Dense,queues,"queues, stacks, quick-sort",True,True
+బైనరీ సెర్చ్ ఎంత వేగంగా పనిచేస్తుంది,multilingual,binary-search,TF-IDF,(no match),,False,False
+బైనరీ సెర్చ్ ఎంత వేగంగా పనిచేస్తుంది,multilingual,binary-search,BM25,(no match),,False,False
+బైనరీ సెర్చ్ ఎంత వేగంగా పనిచేస్తుంది,multilingual,binary-search,Dense,complexity,"complexity, shortest-paths, graphs",False,False
+hash table collision kya hota hai,multilingual,hashing,TF-IDF,hashing,"hashing, dynamic-programming, stacks",True,True
+hash table collision kya hota hai,multilingual,hashing,BM25,hashing,"hashing, dynamic-programming, stacks",True,True
+hash table collision kya hota hai,multilingual,hashing,Dense,hashing,"hashing, stacks, linked-lists",True,True
